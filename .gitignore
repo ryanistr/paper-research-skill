@@ -1,0 +1,11 @@
+# Local secrets and resolved configuration
+.env
+.env.*
+!.env.example
+*.local
+config.local.*
+secrets/
+
+# Editor and OS noise
+.DS_Store
+*.log
